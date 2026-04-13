@@ -8,3 +8,4 @@ playwright/.auth/
 snapshots/
 .DS_Store
 CLAUDE.md
+git-docker.md
