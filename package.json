@@ -1,0 +1,22 @@
+{
+  "name": "nx-free-e2e",
+  "version": "1.0.0",
+  "description": "NotificationX Free — E2E Release Testing Suite",
+  "type": "module",
+  "scripts": {
+    "test": "npx playwright test --project=setup --project=chromium",
+    "test:headed": "npx playwright test --project=setup --project=chromium --headed",
+    "test:ui": "npx playwright test --ui",
+    "report": "npx playwright show-report"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.52.0",
+    "@types/node": "^22.10.2"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7"
+  }
+}
